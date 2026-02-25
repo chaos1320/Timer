@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A beautiful, minimalist Pomodoro timer to help you focus.">
+    <title>Pomodoro Timer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="glass-panel">
+            <h1 class="title">Focus Mode</h1>
+            <div class="timer-display" id="time-display">25:00</div>
+            <div class="controls">
+                <button id="start-btn" class="btn primary">Start</button>
+                <button id="reset-btn" class="btn secondary">Reset</button>
+            </div>
+            <div class="settings">
+                <div class="input-group">
+                    <div class="number-control">
+                        <button class="step-btn" id="dec-hours">-</button>
+                        <input type="number" id="custom-hours" min="0" placeholder="Hrs" class="time-input">
+                        <button class="step-btn" id="inc-hours">+</button>
+                    </div>
+                    <span class="colon">:</span>
+                    <div class="number-control">
+                        <button class="step-btn" id="dec-minutes">-</button>
+                        <input type="number" id="custom-minutes" min="0" max="59" placeholder="Min" class="time-input">
+                        <button class="step-btn" id="inc-minutes">+</button>
+                    </div>
+                </div>
+                <button id="set-time-btn" class="btn secondary small">Set Time</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
